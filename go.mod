@@ -4,7 +4,7 @@ go 1.24
 
 require (
 	github.com/Songmu/flextime v0.1.0
-	github.com/alecthomas/kong v0.8.1
+	github.com/alecthomas/kong v1.17.0
 	github.com/aws/aws-sdk-go-v2 v1.48.2
 	github.com/aws/aws-sdk-go-v2/config v1.33.23
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.1
